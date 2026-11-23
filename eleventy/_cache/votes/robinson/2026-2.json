@@ -1,0 +1,112 @@
+[
+  {
+    "id": 256,
+    "user": "MR",
+    "game": "Robinson",
+    "year": 2026,
+    "version": 2,
+    "primary": true,
+    "contestant": "Petra",
+    "created_at": "2026-09-11T05:55:25.459193+00:00",
+    "updated_at": "2026-10-13T18:34:58.699421+00:00"
+  },
+  {
+    "id": 257,
+    "user": "MR",
+    "game": "Robinson",
+    "year": 2026,
+    "version": 2,
+    "primary": false,
+    "contestant": "Philip",
+    "created_at": "2026-09-11T05:55:27.366537+00:00",
+    "updated_at": "2026-11-04T19:35:47.457374+00:00"
+  },
+  {
+    "id": 259,
+    "user": "RS",
+    "game": "Robinson",
+    "year": 2026,
+    "version": 2,
+    "primary": true,
+    "contestant": "Philip",
+    "created_at": "2026-11-04T19:54:58.408322+00:00",
+    "updated_at": null
+  },
+  {
+    "id": 260,
+    "user": "RS",
+    "game": "Robinson",
+    "year": 2026,
+    "version": 2,
+    "primary": false,
+    "contestant": "Fredrik",
+    "created_at": "2026-11-04T19:55:14.93008+00:00",
+    "updated_at": "2026-11-04T19:57:04.747551+00:00"
+  },
+  {
+    "id": 262,
+    "user": "OR",
+    "game": "Robinson",
+    "year": 2026,
+    "version": 2,
+    "primary": false,
+    "contestant": "Juliette",
+    "created_at": "2026-11-04T20:17:25.322669+00:00",
+    "updated_at": null
+  },
+  {
+    "id": 263,
+    "user": "OR",
+    "game": "Robinson",
+    "year": 2026,
+    "version": 2,
+    "primary": true,
+    "contestant": "Petra",
+    "created_at": "2026-11-04T20:17:58.068311+00:00",
+    "updated_at": null
+  },
+  {
+    "id": 267,
+    "user": "JR",
+    "game": "Robinson",
+    "year": 2026,
+    "version": 2,
+    "primary": true,
+    "contestant": "Philip",
+    "created_at": "2026-11-09T19:36:58.651884+00:00",
+    "updated_at": null
+  },
+  {
+    "id": 268,
+    "user": "JR",
+    "game": "Robinson",
+    "year": 2026,
+    "version": 2,
+    "primary": false,
+    "contestant": "Petra",
+    "created_at": "2026-11-09T19:37:11.890046+00:00",
+    "updated_at": null
+  },
+  {
+    "id": 273,
+    "user": "AR",
+    "game": "Robinson",
+    "year": 2026,
+    "version": 2,
+    "primary": false,
+    "contestant": "Tommy",
+    "created_at": "2026-11-09T19:44:02.782545+00:00",
+    "updated_at": null
+  },
+  {
+    "id": 274,
+    "user": "AR",
+    "game": "Robinson",
+    "year": 2026,
+    "version": 2,
+    "primary": true,
+    "contestant": "Petra",
+    "created_at": "2026-11-09T19:44:30.886414+00:00",
+    "updated_at": null
+  }
+]

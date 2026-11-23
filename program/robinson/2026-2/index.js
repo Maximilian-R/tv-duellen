@@ -27,8 +27,7 @@ game.contestant("Sebastian");
 game.contestant("Ida");
 game.contestant("Desiree");
 
-game.badge = "live";
-// game.lock();
+game.lock();
 
 game.eliminate("Sofia");
 game.eliminate("Moa");
@@ -37,5 +36,18 @@ game.eliminate("Desiree");
 game.eliminate("Ida");
 game.eliminate("Christoffer");
 game.eliminate("Siri");
+
+game.eliminate("Jessica");
+game.eliminate("Maria");
+game.eliminate("Matilda");
+game.eliminate("Tove");
+
+game.eliminate("Milo");
+game.eliminate("Sebastian");
+game.eliminate("Devin");
+game.eliminate("Tommy");
+game.eliminate("Fredrik");
+game.eliminate("Juliette", "Philip");
+game.win("Petra");
 
 export { game };

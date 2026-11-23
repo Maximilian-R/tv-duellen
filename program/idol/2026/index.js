@@ -23,5 +23,8 @@ game.badge = "live";
 
 game.eliminate("My", "Elliot", "Moa", "Liam");
 game.eliminate("Theo", "Armin");
+game.eliminate("Vilhelm", "Felicia");
+game.eliminate("Ella", "Shanaya");
+game.eliminate("Neville");
 
 export { game };

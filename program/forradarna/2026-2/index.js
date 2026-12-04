@@ -2,6 +2,8 @@ import { Forradarna } from "../index.js";
 
 const game = new Forradarna(2026, 2, "Höst");
 
+const traitor = "🎭";
+
 game.contestant("Bathina");
 game.contestant("Caroline");
 game.contestant("Daniela");
@@ -9,15 +11,15 @@ game.contestant("David");
 game.contestant("Erik");
 game.contestant("Fontana");
 game.contestant("Hanna");
-game.contestant("Jessica");
-game.contestant("Johan");
+game.contestant("Jessica", traitor);
+game.contestant("Johan", traitor);
 game.contestant("Klara");
-game.contestant("Lasse");
+game.contestant("Lasse", traitor);
 game.contestant("Melina");
 game.contestant("Minna");
 game.contestant("Mohamed");
 game.contestant("Niklas");
-game.contestant("Robin");
+game.contestant("Robin", traitor);
 game.contestant("Roy");
 game.contestant("Silvana");
 game.contestant("Tim");

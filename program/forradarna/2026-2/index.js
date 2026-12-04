@@ -24,6 +24,18 @@ game.contestant("Tim");
 game.contestant("Tina");
 game.contestant("Yousif");
 
-game.badge = "soon";
+game.badge = "live";
+
+game.eliminate("Melina").reason("MURDER");
+game.eliminate("Erik");
+game.eliminate("David").reason("MURDER");
+game.eliminate("Bathina");
+game.eliminate("Silvana").reason("MURDER");
+game.eliminate("Caroline");
+game.eliminate("Robin");
+game.eliminate("Tina").reason("MURDER");
+game.eliminate("Hanna");
+game.eliminate("Yousif").reason("MURDER");
+game.eliminate("Minna");
 
 export { game };

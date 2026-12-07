@@ -26,5 +26,9 @@ game.eliminate("Theo", "Armin");
 game.eliminate("Vilhelm", "Felicia");
 game.eliminate("Ella", "Shanaya");
 game.eliminate("Neville");
+game.eliminate("Laban", "Ville");
+game.eliminate("Saga");
+game.eliminate("Bligh");
+game.win("Darya");
 
 export { game };
